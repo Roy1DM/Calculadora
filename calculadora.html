@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Básica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="contenedor-principal">
+        <div class="calculadora">
+            <h1 class="titulo">Calculadora básica</h1>
+
+            <div id="pantalla" class="pantalla">0</div>
+
+            <div class="grid-botones">
+                <button class="boton boton-operacion" id="btnLimpiar">C</button>
+                <button class="boton boton-operacion" id="btnDividir">÷</button>
+                <button class="boton boton-operacion" id="btnMultiplicar">×</button>
+                <button class="boton boton-operacion" id="btnRestar">−</button>
+
+                <button class="boton boton-numero" data-numero="7">7</button>
+                <button class="boton boton-numero" data-numero="8">8</button>
+                <button class="boton boton-numero" data-numero="9">9</button>
+                <button class="boton boton-operacion" id="btnSumar">+</button>
+
+                <button class="boton boton-numero" data-numero="4">4</button>
+                <button class="boton boton-numero" data-numero="5">5</button>
+                <button class="boton boton-numero" data-numero="6">6</button>
+                <button class="boton boton-numero" id="btnPunto" data-numero=".">.</button>
+
+                <button class="boton boton-numero" data-numero="1">1</button>
+                <button class="boton boton-numero" data-numero="2">2</button>
+                <button class="boton boton-numero" data-numero="3">3</button>
+
+                <button class="boton boton-numero boton-cero" data-numero="0">0</button>
+                <button class="boton boton-resultado" id="btnResultado">=</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="logica.js"></script>
+</body>
+</html>
