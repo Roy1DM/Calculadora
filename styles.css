@@ -91,7 +91,7 @@ h1 {
 
 /* ===== Selector de CLASE: boton-numero ===== */
 .boton-numero {
-    background-color: #34495e;
+    background-color: red;
     color: #ecf0f1;
     border-color: #5d6d7b;
 }
